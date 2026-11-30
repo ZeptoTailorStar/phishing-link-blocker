@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/qF11QKHt1FalfvGA7">
+  <a href="https://share.google/olqcIScqKarsmVh4w">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-0F766E?style=for-the-badge&logo=google&labelColor=1C1917&color=FB923C" alt="Open the Guide" />
   </a>
 </div>
@@ -186,7 +186,7 @@ Reason.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/qF11QKHt1FalfvGA7">
+  <a href="https://share.google/olqcIScqKarsmVh4w">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-0F766E?style=for-the-badge&logo=google&labelColor=1C1917&color=FB923C" alt="Start the Guide" />
   </a>
 </div>
@@ -307,7 +307,7 @@ Yes — webhook.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/qF11QKHt1FalfvGA7">
+  <a href="https://share.google/olqcIScqKarsmVh4w">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-0F766E?style=for-the-badge&logo=google&labelColor=1C1917&color=FB923C" alt="Open the Guide" />
   </a>
 </div>
